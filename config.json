@@ -5,10 +5,18 @@
   "lookback_days": 21,
   "feed_size": 25,
   "max_tags": 9,
-  "always_tags": ["Investing", "Stansberry Research"],
+  "always_tags": [
+    "Investing",
+    "Stansberry Research"
+  ],
   "skip_slugs": [],
-  "image_style": "A striking editorial illustration for a financial newsletter, in the style of a modern magazine cover illustration: bold composition, rich cinematic color and lighting, painterly digital art, landscape framing with the subject centered.",
+  "image_style": "A striking conceptual editorial illustration for an investing newsletter, like a modern magazine cover: bold composition, rich cinematic color and dramatic lighting, painterly digital art, wide landscape framing.",
   "card_label": "Stansberry Digest",
-  "card_colors": ["#0f2742", "#1d4e7a"],
-  "card_accent": "#e8b04b"
+  "card_colors": [
+    "#0f2742",
+    "#1d4e7a"
+  ],
+  "card_accent": "#e8b04b",
+  "image_prompt_version": 2,
+  "regenerate_days": 14
 }

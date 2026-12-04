@@ -190,10 +190,13 @@ def pick_tags(a):
 
 # ---------------------------------------------------------------- 4. images
 def image_prompt(a):
-    themes = [s.strip(" .'’\"") for s in re.split(r"\.\.\.|…", a["excerpt"]) if s.strip(" .")]
-    themes = [t for t in themes if len(t) > 3][:4]
-    topic = "; ".join(themes) if themes else a["title"]
-    return (f"{CONFIG['image_style']} The scene evokes: {topic}. "
+    topics = [t for t in a.get("tags", []) if t not in CONFIG["always_tags"]][:4]
+    topic_txt = ", ".join(topics) if topics else "the stock market"
+    return (f"{CONFIG['image_style']} Subject: a visual metaphor for the idea of "
+            f"{a['title']}, in the context of {topic_txt}. "
+            "Use symbolic objects, landscapes and abstract market imagery (for example rising or falling "
+            "terrain shaped like a price chart, glowing circuitry, coins, ships, weather, architecture). "
+            "No people, no faces, no human figures. "
             "Absolutely no text, no words, no letters, no numbers, no logos, no signage.")
 
 
@@ -363,14 +366,21 @@ def main():
         a["tags"] = pick_tags(a)
         name, source = make_image(a, slug)
         a.pop("body")
-        a.update(image=name, image_source=source, image_bytes=(IMAGES / name).stat().st_size, image_version=1)
+        a.update(image=name, image_source=source, image_bytes=(IMAGES / name).stat().st_size, image_version=1,
+                 prompt_version=CONFIG.get("image_prompt_version", 1))
         state[slug] = a
         changed = True
         log(f"+ {a['date']}  {a['title']}  [{source}]  tags={a['tags']}")
 
-    # upgrade earlier title cards to AI images once Cloudflare keys exist
+    # upgrade title cards to AI images once Cloudflare keys exist, and redo recent
+    # AI images when the image style changes (bump image_prompt_version in config.json)
     if cf_ready:
+        pv = CONFIG.get("image_prompt_version", 1)
+        recent = (today - dt.timedelta(days=CONFIG.get("regenerate_days", 7))).isoformat()
         for slug, a in state.items():
+            if a.get("prompt_version") != pv and a["date"] >= recent:
+                a["image_source"] = "card"
+                a["prompt_version"] = pv
             if a.get("image_source") == "card":
                 raw = cloudflare_image(image_prompt(a))
                 if raw:

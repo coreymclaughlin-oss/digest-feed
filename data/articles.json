@@ -18,10 +18,11 @@
       "AI",
       "Federal Reserve"
     ],
-    "image": "a-second-chance-not-an-all-clear-v2.jpg",
+    "image": "a-second-chance-not-an-all-clear-v3.jpg",
     "image_source": "cloudflare",
-    "image_bytes": 155137,
-    "image_version": 2
+    "image_bytes": 133895,
+    "image_version": 3,
+    "prompt_version": 2
   },
   "one-for-the-history-books": {
     "url": "https://stansberryresearch.com/stansberry-digest/one-for-the-history-books",
@@ -42,9 +43,10 @@
       "Jensen Huang",
       "Donald Trump"
     ],
-    "image": "one-for-the-history-books-v2.jpg",
+    "image": "one-for-the-history-books-v3.jpg",
     "image_source": "cloudflare",
-    "image_bytes": 188951,
-    "image_version": 2
+    "image_bytes": 149799,
+    "image_version": 3,
+    "prompt_version": 2
   }
 }

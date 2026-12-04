@@ -189,15 +189,35 @@ def pick_tags(a):
 
 
 # ---------------------------------------------------------------- 4. images
+MOTIFS = [
+    "a lone ship on a stormy sea", "a city skyline at dusk", "a vast chessboard", "a balance scale",
+    "a lighthouse in fog", "a winding mountain road", "a glowing circuit-board landscape",
+    "a stormy sky over open plains", "a bridge under construction", "an ornate clock mechanism",
+    "a desert with long shadows", "a rocket launch", "a frozen lake cracking", "a vintage trading floor, empty",
+    "a garden in different seasons", "a tightrope stretched between towers", "an ocean wave cresting",
+    "a maze seen from above", "a forest at sunrise", "stacked gold bars in dramatic light",
+]
+PALETTES = ["deep blues and gold", "teal and orange", "emerald and black", "crimson and charcoal",
+            "soft dawn pastels", "silver and midnight blue", "warm amber and brown"]
+
+
 def image_prompt(a):
-    topics = [t for t in a.get("tags", []) if t not in CONFIG["always_tags"]][:4]
+    # only conceptual topics go into the picture -- no company or person names (avoids logos/likenesses)
+    named = {"Nvidia", "Jensen Huang", "Apple", "Microsoft", "Alphabet", "Amazon", "Meta", "Tesla", "OpenAI",
+             "Anthropic", "Oracle", "Berkshire Hathaway", "Donald Trump", "Dan Ferris", "Mailbag",
+             "Stansberry Investor Hour", "Federal Reserve"}
+    topics = [t for t in a.get("tags", []) if t in TOPICS and t not in named
+              and t not in CONFIG["always_tags"]][:4]
+    if "Federal Reserve" in a.get("tags", []):
+        topics.insert(0, "central banking")
     topic_txt = ", ".join(topics) if topics else "the stock market"
-    return (f"{CONFIG['image_style']} Subject: a visual metaphor for the idea of "
-            f"{a['title']}, in the context of {topic_txt}. "
-            "Use symbolic objects, landscapes and abstract market imagery (for example rising or falling "
-            "terrain shaped like a price chart, glowing circuitry, coins, ships, weather, architecture). "
+    h = sum(ord(c) for c in a.get("url", a.get("title", "")))
+    motif = MOTIFS[h % len(MOTIFS)]
+    palette = PALETTES[(h // len(MOTIFS)) % len(PALETTES)]
+    return (f"{CONFIG['image_style']} Scene: {motif}, as a symbolic visual metaphor for "
+            f"{topic_txt}. Color palette: {palette}. "
             "No people, no faces, no human figures. "
-            "Absolutely no text, no words, no letters, no numbers, no logos, no signage.")
+            "Purely visual: no text, no words, no letters, no numbers, no logos, no signs, no captions.")
 
 
 def cloudflare_image(prompt):

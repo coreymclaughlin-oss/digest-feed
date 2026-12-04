@@ -17,6 +17,6 @@
     "#1d4e7a"
   ],
   "card_accent": "#e8b04b",
-  "image_prompt_version": 2,
+  "image_prompt_version": 3,
   "regenerate_days": 14
 }

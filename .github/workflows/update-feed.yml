@@ -2,11 +2,11 @@ name: Update Digest feed
 
 on:
   schedule:
-    - cron: "17 3 * * *"   # every night, ~10:17 p.m. Eastern
-  workflow_dispatch: {}     # "Run workflow" button
+    - cron: "17 */6 * * *"   # every 6 hours
+  workflow_dispatch: {}       # "Run workflow" button
   push:
     branches: [main]
-    paths: ["generate.py", "config.json", "topics.json", ".github/workflows/update-feed.yml"]
+    paths: ["generate.py", "jp_fix.py", "config.json", "topics.json", ".github/workflows/*.yml"]
 
 permissions:
   contents: write
@@ -32,6 +32,12 @@ jobs:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
         run: python generate.py
+
+      - name: Touch up imported articles in JournoPortfolio
+        env:
+          JP_EMAIL: ${{ secrets.JP_EMAIL }}
+          JP_PASSWORD: ${{ secrets.JP_PASSWORD }}
+        run: python jp_fix.py
 
       - name: Save changes
         run: |

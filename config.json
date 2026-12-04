@@ -1,0 +1,14 @@
+{
+  "author": "Corey McLaughlin",
+  "site_url": "https://coreymclaughlin-oss.github.io/digest-feed",
+  "start_date": "2026-11-19",
+  "lookback_days": 21,
+  "feed_size": 25,
+  "max_tags": 9,
+  "always_tags": ["Investing", "Stansberry Research"],
+  "skip_slugs": [],
+  "image_style": "A striking editorial illustration for a financial newsletter, in the style of a modern magazine cover illustration: bold composition, rich cinematic color and lighting, painterly digital art, landscape framing with the subject centered.",
+  "card_label": "Stansberry Digest",
+  "card_colors": ["#0f2742", "#1d4e7a"],
+  "card_accent": "#e8b04b"
+}

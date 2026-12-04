@@ -1,0 +1,379 @@
+{
+  "AI": [
+    "AI",
+    "artificial intelligence",
+    "ChatGPT",
+    "large language model",
+    "LLM",
+    "LLMs"
+  ],
+  "AI Boom": [
+    "AI boom",
+    "AI trade",
+    "AI spending",
+    "AI capex",
+    "AI build-out",
+    "AI buildout"
+  ],
+  "AI Bubble": [
+    "AI bubble",
+    "bubble",
+    "bubbles"
+  ],
+  "Technology": [
+    "tech stocks",
+    "Big Tech",
+    "technology",
+    "Magnificent Seven",
+    "Mag 7"
+  ],
+  "Chips": [
+    "chip",
+    "chips",
+    "semiconductor",
+    "semiconductors",
+    "chipmaker",
+    "chipmakers",
+    "GPU",
+    "GPUs"
+  ],
+  "Data Centers": [
+    "data center",
+    "data centers",
+    "hyperscaler",
+    "hyperscalers"
+  ],
+  "Cybersecurity": [
+    "cybersecurity",
+    "hack",
+    "hackers",
+    "hacking",
+    "cyberattack"
+  ],
+  "Nvidia": [
+    "Nvidia",
+    "NVDA"
+  ],
+  "Jensen Huang": [
+    "Jensen Huang"
+  ],
+  "Apple": [
+    "Apple",
+    "AAPL"
+  ],
+  "Microsoft": [
+    "Microsoft",
+    "MSFT"
+  ],
+  "Alphabet": [
+    "Alphabet",
+    "Google",
+    "GOOGL"
+  ],
+  "Amazon": [
+    "Amazon",
+    "AMZN"
+  ],
+  "Meta": [
+    "Meta Platforms",
+    "Meta",
+    "Facebook"
+  ],
+  "Tesla": [
+    "Tesla",
+    "TSLA",
+    "Elon Musk"
+  ],
+  "OpenAI": [
+    "OpenAI",
+    "Sam Altman"
+  ],
+  "Anthropic": [
+    "Anthropic"
+  ],
+  "Oracle": [
+    "Oracle"
+  ],
+  "Berkshire Hathaway": [
+    "Berkshire Hathaway",
+    "Warren Buffett",
+    "Buffett"
+  ],
+  "Federal Reserve": [
+    "Federal Reserve",
+    "the Fed",
+    "FOMC",
+    "Fed Chair",
+    "Jerome Powell",
+    "Powell"
+  ],
+  "Interest Rates": [
+    "interest rates",
+    "rate cut",
+    "rate cuts",
+    "rate hike",
+    "rate hikes",
+    "fed funds"
+  ],
+  "Inflation": [
+    "inflation",
+    "CPI",
+    "consumer price index",
+    "PCE",
+    "deflation",
+    "stagflation"
+  ],
+  "Recession": [
+    "recession",
+    "downturn",
+    "hard landing",
+    "soft landing"
+  ],
+  "Economy": [
+    "economy",
+    "GDP",
+    "economic growth"
+  ],
+  "Jobs Report": [
+    "jobs report",
+    "unemployment rate",
+    "payrolls",
+    "nonfarm",
+    "jobless claims",
+    "labor market"
+  ],
+  "Bonds": [
+    "bond",
+    "bonds",
+    "Treasury",
+    "Treasurys",
+    "yields",
+    "10-year yield",
+    "yield curve"
+  ],
+  "10-Year Treasury": [
+    "10-year Treasury",
+    "10-year yield"
+  ],
+  "Debt": [
+    "national debt",
+    "deficit",
+    "deficits",
+    "debt ceiling"
+  ],
+  "Dollar": [
+    "U.S. dollar",
+    "dollar index",
+    "DXY"
+  ],
+  "Gold": [
+    "gold",
+    "gold price",
+    "gold stocks"
+  ],
+  "Silver": [
+    "silver"
+  ],
+  "Bitcoin": [
+    "bitcoin",
+    "BTC"
+  ],
+  "Crypto": [
+    "crypto",
+    "cryptocurrency",
+    "cryptocurrencies",
+    "Ethereum",
+    "stablecoin",
+    "stablecoins"
+  ],
+  "Oil": [
+    "oil",
+    "crude",
+    "OPEC",
+    "oil prices",
+    "gas prices",
+    "gasoline"
+  ],
+  "Energy": [
+    "energy",
+    "natural gas",
+    "power grid",
+    "electricity",
+    "nuclear power",
+    "utilities"
+  ],
+  "Housing": [
+    "housing",
+    "home prices",
+    "mortgage",
+    "mortgages",
+    "real estate",
+    "homebuilders"
+  ],
+  "Earnings": [
+    "earnings",
+    "earnings season",
+    "quarterly results",
+    "guidance"
+  ],
+  "Valuations": [
+    "valuation",
+    "valuations",
+    "P/E",
+    "price-to-earnings",
+    "CAPE",
+    "overvalued"
+  ],
+  "Stock Market": [
+    "stock market",
+    "S&P 500",
+    "Dow",
+    "Nasdaq",
+    "Russell 2000",
+    "stocks"
+  ],
+  "Market Crash": [
+    "crash",
+    "sell-off",
+    "selloff",
+    "correction",
+    "bear market",
+    "plunge"
+  ],
+  "Bull Market": [
+    "bull market",
+    "all-time high",
+    "all-time highs",
+    "record high",
+    "record highs",
+    "rally"
+  ],
+  "Volatility": [
+    "volatility",
+    "VIX",
+    "fear gauge"
+  ],
+  "Sentiment": [
+    "sentiment",
+    "extreme fear",
+    "extreme greed",
+    "Fear & Greed"
+  ],
+  "Tariffs": [
+    "tariff",
+    "tariffs",
+    "trade war"
+  ],
+  "China": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping"
+  ],
+  "Politics": [
+    "Washington",
+    "Congress",
+    "White House",
+    "election",
+    "midterms",
+    "Senate"
+  ],
+  "Donald Trump": [
+    "Trump",
+    "Donald Trump"
+  ],
+  "Government Shutdown": [
+    "government shutdown",
+    "shutdown"
+  ],
+  "Regulation": [
+    "regulation",
+    "regulators",
+    "SEC",
+    "antitrust"
+  ],
+  "Banks": [
+    "bank",
+    "banks",
+    "banking",
+    "JPMorgan",
+    "Wall Street banks"
+  ],
+  "Private Credit": [
+    "private credit",
+    "private equity"
+  ],
+  "IPO": [
+    "IPO",
+    "IPOs",
+    "initial public offering"
+  ],
+  "Dividends": [
+    "dividend",
+    "dividends",
+    "income investors"
+  ],
+  "Retirement": [
+    "retirement",
+    "retirees",
+    "401(k)",
+    "Social Security"
+  ],
+  "Consumers": [
+    "consumer",
+    "consumers",
+    "consumer spending",
+    "retail sales"
+  ],
+  "Defense": [
+    "defense stocks",
+    "Pentagon",
+    "military"
+  ],
+  "War": [
+    "Iran",
+    "Israel",
+    "Ukraine",
+    "Russia",
+    "the war",
+    "wartime"
+  ],
+  "Healthcare": [
+    "health care",
+    "healthcare",
+    "biotech",
+    "pharma",
+    "drugmakers"
+  ],
+  "Market History": [
+    "dot-com",
+    "1929",
+    "1987",
+    "2008",
+    "financial crisis",
+    "Great Depression"
+  ],
+  "Technical Analysis": [
+    "breakout",
+    "breakouts",
+    "moving average",
+    "technical analysis"
+  ],
+  "Options": [
+    "options trading",
+    "0DTE",
+    "options traders"
+  ],
+  "Stansberry Investor Hour": [
+    "Stansberry Investor Hour",
+    "Investor Hour",
+    "podcast"
+  ],
+  "Dan Ferris": [
+    "Dan Ferris"
+  ],
+  "Mailbag": [
+    "mailbag",
+    "Mailbag"
+  ]
+}

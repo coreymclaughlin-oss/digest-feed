@@ -35,6 +35,17 @@ To replace an image, upload a new file over `docs/images/<slug>.jpg`.
 
 On the next run, the title cards on recent issues are swapped for AI images.
 
+## JournoPortfolio touch-up (`jp_fix.py`)
+
+JournoPortfolio's feed importer reads the Stansberry page directly. That means it ignores the
+feed's image and tags, and it leaves " | Stansberry Research" on the end of the title. So after each import,
+`jp_fix.py` logs in to JournoPortfolio and edits every new Digest entry. It sets the clean title and the subtitle
+excerpt, adds the **Investing** tag plus topic tags, and uploads the thumbnail. It also adds a missing
+Investing tag or removes the title suffix on any other recent Digest entry.
+
+It needs two repository secrets: `JP_EMAIL` and `JP_PASSWORD`. Without them the step is skipped.
+The job runs every 6 hours, so new issues are usually fixed within a few hours of the import.
+
 ## How it works
 
 `generate.py` does the following:

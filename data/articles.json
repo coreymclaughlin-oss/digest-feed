@@ -22,7 +22,8 @@
     "image_source": "cloudflare",
     "image_bytes": 114327,
     "image_version": 5,
-    "prompt_version": 4
+    "prompt_version": 4,
+    "jp_fixed": 3928107
   },
   "one-for-the-history-books": {
     "url": "https://stansberryresearch.com/stansberry-digest/one-for-the-history-books",
@@ -47,6 +48,7 @@
     "image_source": "cloudflare",
     "image_bytes": 40930,
     "image_version": 5,
-    "prompt_version": 4
+    "prompt_version": 4,
+    "jp_fixed": 3928108
   }
 }

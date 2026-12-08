@@ -50,5 +50,30 @@
     "image_version": 5,
     "prompt_version": 4,
     "jp_fixed": 3928108
+  },
+  "bad-news-for-two-ai-giants": {
+    "url": "https://stansberryresearch.com/stansberry-digest/bad-news-for-two-ai-giants",
+    "authors": [
+      "Corey McLaughlin"
+    ],
+    "title": "Bad News for Two AI Giants",
+    "date": "2026-12-07",
+    "excerpt": "Gabe's series, in review... Nvidia missed a deadline... 'Tone at the top'... What 'no misstatement' means... OpenAI's $50 billion stall... 'Harvest now, decrypt later'... Our AI event is Wednesday...",
+    "tags": [
+      "Investing",
+      "Stansberry Research",
+      "AI",
+      "Nvidia",
+      "OpenAI",
+      "Cybersecurity",
+      "Stock Market",
+      "Anthropic",
+      "Arm"
+    ],
+    "image": "bad-news-for-two-ai-giants.jpg",
+    "image_source": "cloudflare",
+    "image_bytes": 142525,
+    "image_version": 1,
+    "prompt_version": 4
   }
 }

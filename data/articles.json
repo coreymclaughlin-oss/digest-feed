@@ -76,5 +76,30 @@
     "image_version": 1,
     "prompt_version": 4,
     "jp_fixed": 3932983
+  },
+  "watch-for-the-bankers-to-cry-uncle": {
+    "url": "https://stansberryresearch.com/stansberry-digest/watch-for-the-bankers-to-cry-uncle",
+    "authors": [
+      "Corey McLaughlin"
+    ],
+    "title": "Watch for the Bankers to Cry Uncle",
+    "date": "2026-12-08",
+    "excerpt": "Tomorrow's triple-header... Watch the lenders... A $7 billion drop in a $270 billion bucket... Credit freezes end capex booms... The 8% mark in the bond market... What to watch with your money... One more reminder about tomorrow...",
+    "tags": [
+      "Investing",
+      "Stansberry Research",
+      "AI",
+      "Stock Market",
+      "Bonds",
+      "AI Boom",
+      "Nvidia",
+      "Market History",
+      "China"
+    ],
+    "image": "watch-for-the-bankers-to-cry-uncle.jpg",
+    "image_source": "cloudflare",
+    "image_bytes": 79671,
+    "image_version": 1,
+    "prompt_version": 4
   }
 }

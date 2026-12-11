@@ -102,5 +102,30 @@
     "image_version": 1,
     "prompt_version": 4,
     "jp_fixed": 3935212
+  },
+  "the-unwinding": {
+    "url": "https://stansberryresearch.com/stansberry-digest/the-unwinding",
+    "authors": [
+      "Corey McLaughlin"
+    ],
+    "title": "The Unwinding",
+    "date": "2026-12-10",
+    "excerpt": "Nvidia meets a deadline... But it has problems... Prices are still 'stuck'... Warsh on jobs: 'Close to full employment'... Mike Barrett's four-part labor-market mosaic... Your paycheck versus prices... A note from Doc...",
+    "tags": [
+      "Investing",
+      "Stansberry Research",
+      "Jobs Report",
+      "Nvidia",
+      "Inflation",
+      "AI",
+      "Economy",
+      "Stock Market",
+      "Federal Reserve"
+    ],
+    "image": "the-unwinding.jpg",
+    "image_source": "cloudflare",
+    "image_bytes": 45584,
+    "image_version": 1,
+    "prompt_version": 4
   }
 }

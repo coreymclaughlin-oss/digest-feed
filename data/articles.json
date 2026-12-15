@@ -128,5 +128,30 @@
     "image_version": 1,
     "prompt_version": 4,
     "jp_fixed": 3937539
+  },
+  "were-not-the-dinosaurs-yet": {
+    "url": "https://stansberryresearch.com/stansberry-digest/were-not-the-dinosaurs-yet",
+    "authors": [
+      "Corey McLaughlin"
+    ],
+    "title": "We're Not the Dinosaurs (Yet)",
+    "date": "2026-12-14",
+    "excerpt": "Taking the 'good' with the bad... We're not the dinosaurs – yet... 11 million people, locked out... The money was there, but nobody could see it... Plenty of fear... What history says... The charts tentatively agree... Be patient, but don't be surprised...",
+    "tags": [
+      "Investing",
+      "Stansberry Research",
+      "Stock Market",
+      "AI",
+      "Retirement",
+      "Market Crash",
+      "Federal Reserve",
+      "Cybersecurity",
+      "Nvidia"
+    ],
+    "image": "were-not-the-dinosaurs-yet.jpg",
+    "image_source": "cloudflare",
+    "image_bytes": 59485,
+    "image_version": 1,
+    "prompt_version": 4
   }
 }

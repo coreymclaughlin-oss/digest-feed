@@ -152,6 +152,32 @@
     "image_source": "cloudflare",
     "image_bytes": 59485,
     "image_version": 1,
+    "prompt_version": 4,
+    "jp_fixed": 3940197
+  },
+  "authentic-inflation": {
+    "url": "https://stansberryresearch.com/stansberry-digest/authentic-inflation",
+    "authors": [
+      "Corey McLaughlin"
+    ],
+    "title": "Authentic Inflation",
+    "date": "2026-12-15",
+    "excerpt": "More real-world inflation... Ten months in, where are we with Iran?... The 'unwinding' continues... 'Buy now, pay later' comes to AI... In Texas, where are the customers?... Housing-bubble callbacks... Prepare for 'chaos'...",
+    "tags": [
+      "Investing",
+      "Stansberry Research",
+      "War",
+      "Inflation",
+      "AI",
+      "Nvidia",
+      "Data Centers",
+      "Stock Market",
+      "Energy"
+    ],
+    "image": "authentic-inflation.jpg",
+    "image_source": "cloudflare",
+    "image_bytes": 90007,
+    "image_version": 1,
     "prompt_version": 4
   }
 }

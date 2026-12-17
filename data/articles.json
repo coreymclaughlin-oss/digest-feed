@@ -178,6 +178,7 @@
     "image_source": "cloudflare",
     "image_bytes": 90007,
     "image_version": 1,
-    "prompt_version": 4
+    "prompt_version": 4,
+    "jp_fixed": 3940909
   }
 }
